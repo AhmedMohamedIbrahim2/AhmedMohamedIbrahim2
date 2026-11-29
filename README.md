@@ -18,5 +18,6 @@ Python (Pandas, NumPy) · SQL · Power BI (DAX, Power Query) · Tableau · Excel
 ## Links
 
 - Portfolio: https://ahmedmohameddata.vercel.app
+- [Download my CV (PDF)](ahmed-mohamed-ibrahim-cv-data-analyst.pdf)
 - LinkedIn: https://www.linkedin.com/in/ahmedmohameddata
 - Kaggle: https://www.kaggle.com/ahmedmohamedibrahim1
